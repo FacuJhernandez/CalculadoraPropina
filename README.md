@@ -11,7 +11,7 @@ Calcula la propina de una cuenta según el porcentaje elegido y el total a pagar
 Desde una terminal:
 
 ```bash
-git clone https://github.com/FacuJhernandez/CalculadoraPropinas.git
+git clone https://github.com/FacuJhernandez/CalculadoraPropina.git
 cd CalculadoraPropinas
 dotnet run --project PropinasApp
 ```
