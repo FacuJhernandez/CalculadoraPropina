@@ -12,7 +12,7 @@ Desde una terminal:
 
 ```bash
 git clone https://github.com/FacuJhernandez/CalculadoraPropina.git
-cd CalculadoraPropinas
+cd CalculadoraPropina
 dotnet run --project PropinasApp
 ```
 

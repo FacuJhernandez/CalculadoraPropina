@@ -10,7 +10,7 @@ public  class CalculadoraPropinas
 
      public double CalcularTotal(double monto, int porcentaje)
     {
-        return monto + ((monto * porcentaje) /100);
+        return monto + CalcularPropina(monto, porcentaje);
     }
 
 
