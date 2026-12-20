@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="PropinasApp/PropinasApp.csproj" />
+  <Project Path="PropinasCore/PropinasCore.csproj" />
+</Solution>
